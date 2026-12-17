@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.log
+video/
+.pytest_cache/
+/launch.out
+/launch.sh
+/PROMPT.txt
